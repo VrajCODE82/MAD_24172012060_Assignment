@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:id="@+id/main"
+    tools:context=".NotificationsActivity">
+
+    <ImageView
+        android:id="@+id/backArrow"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/ic_back"
+        app:layout_constraintTop_toTopOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="20dp"/>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Notifications"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+    <!-- Today Label -->
+    <TextView
+        android:id="@+id/tvToday"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Today"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Notification 1 -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardMilk"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="3dp"
+        app:layout_constraintTop_toBottomOf="@id/tvToday"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imgMilk"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/milk"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <TextView
+                android:id="@+id/txtMilkTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Milk will expire tomorrow"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/imgMilk"
+                app:layout_constraintTop_toTopOf="@id/imgMilk"
+                android:layout_marginStart="10dp"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/txtMilkDesc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Don't forget to use it before it's gone."
+                android:textColor="#777"
+                android:textSize="13sp"
+                app:layout_constraintTop_toBottomOf="@id/txtMilkTitle"
+                app:layout_constraintStart_toStartOf="@id/txtMilkTitle"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1 hr ago"
+                android:textSize="12sp"
+                android:textColor="#999"
+                app:layout_constraintTop_toBottomOf="@id/txtMilkDesc"
+                app:layout_constraintStart_toStartOf="@id/txtMilkDesc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Notification 2 -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardRecipe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="10dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="3dp"
+        app:layout_constraintTop_toBottomOf="@id/cardMilk"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imgRecipe"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/sample_meal1"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <TextView
+                android:id="@+id/txtRecipeTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Try this recipe – use your eggs and Apples"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/imgRecipe"
+                app:layout_constraintTop_toTopOf="@id/imgRecipe"
+                android:layout_marginStart="10dp"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/txtRecipeDesc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="Perfect for breakfast and helps reduce waste."
+                android:textColor="#777"
+                android:textSize="13sp"
+                app:layout_constraintTop_toBottomOf="@id/txtRecipeTitle"
+                app:layout_constraintStart_toStartOf="@id/txtRecipeTitle"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4 hr ago"
+                android:textSize="12sp"
+                android:textColor="#999"
+                app:layout_constraintTop_toBottomOf="@id/txtRecipeDesc"
+                app:layout_constraintStart_toStartOf="@id/txtRecipeDesc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Tomorrow Label -->
+    <TextView
+        android:id="@+id/tvTomorrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tomorrow"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintTop_toBottomOf="@id/cardRecipe"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <!-- Notification 3 -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardBadge"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="8dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="3dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTomorrow"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <ImageView
+                android:id="@+id/imgBadge"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/badge"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent" />
+
+            <TextView
+                android:id="@+id/txtBadgeTitle"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="New badge – Zero waste hero"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                app:layout_constraintStart_toEndOf="@id/imgBadge"
+                app:layout_constraintTop_toTopOf="@id/imgBadge"
+                android:layout_marginStart="10dp"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:id="@+id/txtBadgeDesc"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="You're making a real difference!"
+                android:textColor="#777"
+                android:textSize="13sp"
+                app:layout_constraintTop_toBottomOf="@id/txtBadgeTitle"
+                app:layout_constraintStart_toStartOf="@id/txtBadgeTitle"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2 hr ago"
+                android:textSize="12sp"
+                android:textColor="#999"
+                app:layout_constraintTop_toBottomOf="@id/txtBadgeDesc"
+                app:layout_constraintStart_toStartOf="@id/txtBadgeDesc" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

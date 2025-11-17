@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">MAD_24172012060_Assignment</string>
+    <string-array name="product_categories">
+        <item>Fruits</item>
+        <item>Vegetables</item>
+        <item>Dairy</item>
+        <item>Beverages</item>
+        <item>Snacks</item>
+    </string-array>
+
+    <string-array name="units">
+        <item>Kg</item>
+        <item>Gram</item>
+        <item>Litre</item>
+        <item>ml</item>
+        <item>Piece</item>
+    </string-array>
+</resources>
